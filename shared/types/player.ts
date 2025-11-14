@@ -52,7 +52,7 @@ export interface IPlayer {
 export function getTeamFromPosition(position:PlayerPosition):TeamPosition{
     let team;
 
-    if(position%2==1)
+    if(position%2==0)
     {
         team=TeamPosition.TEAM_A;
     }
